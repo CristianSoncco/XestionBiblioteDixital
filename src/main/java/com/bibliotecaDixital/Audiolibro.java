@@ -1,3 +1,5 @@
+package com.bibliotecaDixital;
+
 public class Audiolibro extends RecursoDixital {
     private int duracion; // en minutos
     private String narrador;
@@ -15,9 +17,9 @@ public class Audiolibro extends RecursoDixital {
         System.out.println("Duración: " + duracion + " minutos");
         System.out.println("Narrador: " + narrador);
         System.out.println("Días de préstamo: " + diasEmprestimo);
-        System.out.println("Estado: " + (emprestado ? "Emprestado" : "Disponible"));
+        System.out.println("Estado: " + (emprestado ? "Prestado" : "Dispoñible"));
         if (emprestado) {
-            System.out.println("Fecha de devolución: " + fechaDevolucion);
+            System.out.println("Data de devolución: " + fechaDevolucion);
         }
         System.out.println();
     }

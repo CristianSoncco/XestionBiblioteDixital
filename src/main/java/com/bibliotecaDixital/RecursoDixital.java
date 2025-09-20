@@ -1,3 +1,7 @@
+package com.bibliotecaDixital;
+
+import java.time.LocalDate;
+
 // PASO 2: Clase base RecursoDixital (Herencia)
 public abstract class RecursoDixital implements Emprestimo {
     protected String titulo;
@@ -22,10 +26,10 @@ public abstract class RecursoDixital implements Emprestimo {
             emprestado = true;
             fechaEmprestimo = LocalDate.now();
             fechaDevolucion = fechaEmprestimo.plusDays(diasEmprestimo);
-            System.out.println("Recurso '" + titulo + "' emprestado correctamente.");
-            System.out.println("Fecha de devolución: " + fechaDevolucion);
+            System.out.println("Recurso '" + titulo + "' prestado correctamente.");
+            System.out.println("Data de devolución: " + fechaDevolucion);
         } else {
-            System.out.println("El recurso '" + titulo + "' ya está emprestado.");
+            System.out.println("O recurso '" + titulo + "' xa está prestado.");
         }
     }
     
@@ -35,9 +39,9 @@ public abstract class RecursoDixital implements Emprestimo {
             emprestado = false;
             fechaEmprestimo = null;
             fechaDevolucion = null;
-            System.out.println("Recurso '" + titulo + "' devuelto correctamente.");
+            System.out.println("Recurso '" + titulo + "' devolto correctamente.");
         } else {
-            System.out.println("El recurso '" + titulo + "' no estaba emprestado.");
+            System.out.println("O recurso '" + titulo + "' non estaba prestado.");
         }
     }
     

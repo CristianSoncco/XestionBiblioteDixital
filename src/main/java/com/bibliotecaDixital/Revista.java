@@ -1,3 +1,7 @@
+package com.bibliotecaDixital;
+
+import java.time.LocalDate;
+
 public class Revista extends RecursoDixital {
     private String issn;
     private int numero;
@@ -16,11 +20,11 @@ public class Revista extends RecursoDixital {
         System.out.println("Título: " + titulo);
         System.out.println("ISSN: " + issn);
         System.out.println("Número: " + numero);
-        System.out.println("Fecha: " + fecha);
+        System.out.println("Data: " + fecha);
         System.out.println("Días de préstamo: " + diasEmprestimo);
-        System.out.println("Estado: " + (emprestado ? "Emprestado" : "Disponible"));
+        System.out.println("Estado: " + (emprestado ? "Prestado" : "Dispoñible"));
         if (emprestado) {
-            System.out.println("Fecha de devolución: " + fechaDevolucion);
+            System.out.println("Data de devolución: " + fechaDevolucion);
         }
         System.out.println();
     }
@@ -28,5 +32,5 @@ public class Revista extends RecursoDixital {
     // Getters específicos
     public String getIssn() { return issn; }
     public int getNumero() { return numero; }
-    public LocalDate getFecha() { return fecha; }
+    public String getFecha() { return fecha.toString(); }
 }

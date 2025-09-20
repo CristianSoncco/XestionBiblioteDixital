@@ -1,3 +1,5 @@
+package com.bibliotecaDixital;
+
 public class Libro extends RecursoDixital {
     private String isbn;
     private String autor;
@@ -18,9 +20,9 @@ public class Libro extends RecursoDixital {
         System.out.println("Autor: " + autor);
         System.out.println("Editorial: " + editorial);
         System.out.println("Días de préstamo: " + diasEmprestimo);
-        System.out.println("Estado: " + (emprestado ? "Emprestado" : "Disponible"));
+        System.out.println("Estado: " + (emprestado ? "Prestado" : "Dispoñible"));
         if (emprestado) {
-            System.out.println("Fecha de devolución: " + fechaDevolucion);
+            System.out.println("Data de devolución: " + fechaDevolucion);
         }
         System.out.println();
     }
